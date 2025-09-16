@@ -1,0 +1,8 @@
+{
+  "name": "Identificador de Plantas con IA",
+  "description": "Una aplicación que permite a los usuarios tomar una foto de una planta, identificarla usando IA y recibir información detallada sobre su cuidado.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "prompt": ""
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Identificador de Plantas con IA</title>
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#16a34a" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @keyframes fade-in {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .animate-fade-in {
+        animation: fade-in 0.5s ease-out forwards;
+      }
+      .text-3d-effect {
+        color: #16a34a; 
+        text-shadow: 
+          1px 1px 0px #15803d,
+          2px 2px 0px #15803d,
+          4px 4px 8px rgba(0, 0, 0, 0.25);
+      }
+      /* --- Estilos de Botón 3D --- */
+      .btn-3d {
+        position: relative;
+        border: none;
+        transition: all 0.1s ease-out;
+        cursor: pointer;
+      }
+      .btn-3d:active {
+        top: 4px; /* Mueve el botón hacia abajo al hacer clic */
+      }
+      .btn-3d-green {
+        background-color: #22c55e; /* green-500 */
+        box-shadow: 0 4px 0 #15803d; /* Sombra más oscura (green-700) */
+      }
+      .btn-3d-green:active {
+        box-shadow: 0 1px 0 #15803d; /* Sombra reducida al presionar */
+      }
+       .btn-3d-gray {
+        background-color: #d1d5db; /* gray-300 */
+        box-shadow: 0 4px 0 #6b7280; /* Sombra más oscura (gray-500) */
+        color: #1f2937; /* gray-800 */
+      }
+      .btn-3d-gray:active {
+        box-shadow: 0 1px 0 #6b7280;
+      }
+
+      @media print {
+        .no-print {
+          display: none !important;
+        }
+        body, #root {
+          background: white !important;
+        }
+        main {
+          padding: 0 !important;
+          margin: 0 !important;
+          justify-content: flex-start !important;
+          height: auto !important;
+          min-height: auto !important;
+        }
+        .printable-card {
+          box-shadow: none !important;
+          border: 1px solid #eee;
+          margin: 0 !important;
+          max-width: 100% !important;
+          width: 100% !important;
+          border-radius: 0 !important;
+        }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.1.1/",
+    "react": "https://esm.sh/react@^19.1.1",
+    "@google/genai": "https://esm.sh/@google/genai@^1.13.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.1.1/"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

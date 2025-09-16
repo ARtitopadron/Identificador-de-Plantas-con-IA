@@ -1,0 +1,21 @@
+{
+  "short_name": "Plantas IA",
+  "name": "Identificador de Plantas con IA",
+  "description": "Una aplicación que permite a los usuarios tomar una foto de una planta, identificarla usando IA y recibir información detallada sobre su cuidado.",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#16a34a",
+  "background_color": "#f0fdf4"
+}
